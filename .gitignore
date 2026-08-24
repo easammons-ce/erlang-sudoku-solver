@@ -1,0 +1,13 @@
+/ebin/
+*.beam
+erl_crash.dump
+
+# Common Erlang build artifacts
+/_build/
+/.rebar3/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
